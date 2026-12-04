@@ -1,0 +1,12 @@
+# secrets and local configuration
+.env
+
+# data (raw file, cleaned file, Iceberg warehouse) and runtime files
+data/
+logs/
+config/
+
+# Python and editor files
+__pycache__/
+*.pyc
+*.swp
